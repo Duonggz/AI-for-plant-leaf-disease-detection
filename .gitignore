@@ -1,0 +1,6 @@
+.venv311/
+dataset/
+my_new_data/
+models/
+*.zip
+__pycache__/
