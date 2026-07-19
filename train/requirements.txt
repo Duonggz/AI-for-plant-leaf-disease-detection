@@ -1,0 +1,6 @@
+# Training-only dependencies. Install alongside backend/requirements.txt:
+#   pip install -r backend/requirements.txt -r train/requirements.txt
+-r ../backend/requirements.txt
+scikit-learn==1.4.2
+matplotlib==3.8.4
+seaborn==0.13.2

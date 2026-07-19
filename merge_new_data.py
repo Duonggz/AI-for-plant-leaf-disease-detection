@@ -20,8 +20,8 @@ PHASH_MAX_DISTANCE = 8   # Hamming distance để loại near-duplicate
 
 # Đường dẫn mặc định
 BASE_DIR        = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_CLEANED = os.path.join(BASE_DIR, "../dataset/PlantVillage_cleaned")
-DEFAULT_REPORT  = os.path.join(BASE_DIR, "../models/merge_report.json")
+DEFAULT_CLEANED = os.path.join(BASE_DIR, "dataset/PlantVillage_cleaned")
+DEFAULT_REPORT  = os.path.join(BASE_DIR, "models/merge_report.json")
 
 
 
