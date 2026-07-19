@@ -50,31 +50,31 @@ The system accepts a photograph of a plant leaf and returns a disease classifica
                                  │  multipart/form-data (POST /predict)
                                  ▼
                     ┌──────────────────────────┐
-                    │      FastAPI Backend      │
-                    │        (backend/)         │
-                    │  1. Leaf-image validation │
-                    │  2. DenseNet121 inference │
-                    │  3. Species gate check    │
-                    │  4. Confidence gating     │
-                    │  5. Diagnostic payload    │
+                    │      FastAPI Backend     │
+                    │        (backend/)        │
+                    │  1. Leaf-image validation│
+                    │  2. DenseNet121 inference│
+                    │  3. Species gate check   │
+                    │  4. Confidence gating    │
+                    │  5. Diagnostic payload   │
                     └────────────┬─────────────┘
                                  │  loads at startup
                                  ▼
                     ┌──────────────────────────┐
-                    │      Model Artifacts      │
-                    │  plant_disease_densenet   │
-                    │  121_final.h5             │
-                    │  class_names.json         │
-                    │  species_gate_stats.json  │
+                    │      Model Artifacts     │
+                    │  plant_disease_densenet  │
+                    │  121_final.h5            │
+                    │  class_names.json        │
+                    │  species_gate_stats.json │
                     └──────────────────────────┘
                                  ▲
                                  │  produced by
                     ┌──────────────────────────┐
-                    │     Training Pipeline     │
-                    │          (train/)         │
-                    │  clean_dataset.py         │
-                    │  train_model.py           │
-                    │  build_species_gate.py    │
+                    │     Training Pipeline    │
+                    │          (train/)        │
+                    │  clean_dataset.py        │
+                    │  train_model.py          │
+                    │  build_species_gate.py   │
                     └──────────────────────────┘
 ```
 
